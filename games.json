@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1",
+    "title": "Player Unknown's Battle Ground: PUBG",
+    "coverPhoto": "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=400&h=225&fit=crop",
+    "category": "FPS",
+    "downloadLink": "https://www.pubgmobile.com/en-US/home.shtml",
+    "description": "PUBG Mobile is a fast-paced battle royale game where players fight for survival, strategy, and victory on dynamic maps. Drop into massive battlegrounds and compete against 100 players in intense combat scenarios.",
+    "ratings": "4.5",
+    "developer": "Krafton"
+  },
+  {
+    "id": "2",
+    "title": "Celeste",
+    "coverPhoto": "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=400&h=225&fit=crop",
+    "category": "Platformer",
+    "downloadLink": "https://www.celestegame.com/",
+    "description": "A critically acclaimed platformer about climbing a mountain and overcoming inner demons. Help Madeline survive her journey to the summit of Celeste Mountain in this tight platformer from the creators of TowerFall.",
+    "ratings": "4.8",
+    "developer": "Matt Makes Games"
+  },
+  {
+    "id": "3",
+    "title": "Hades",
+    "coverPhoto": "https://images.unsplash.com/photo-1538481199705-c710c4e965fc?w=400&h=225&fit=crop",
+    "category": "Roguelike",
+    "downloadLink": "https://supergiantgames.com/games/hades/",
+    "description": "Defy the god of the dead as you hack and slash out of the Underworld in this rogue-like dungeon crawler. A beautifully crafted action roguelike from Supergiant Games featuring stunning art and compelling storytelling.",
+    "ratings": "4.9",
+    "developer": "Supergiant Games"
+  },
+  {
+    "id": "4",
+    "title": "Stardew Valley",
+    "coverPhoto": "https://images.unsplash.com/photo-1625805866449-3589fe3f71a3?w=400&h=225&fit=crop",
+    "category": "Simulation",
+    "downloadLink": "https://www.stardewvalley.net/",
+    "description": "You've inherited your grandfather's old farm plot in Stardew Valley. Armed with hand-me-down tools and a few coins, you set out to begin your new life. Can you learn to live off the land and turn these overgrown fields into a thriving home?",
+    "ratings": "4.9",
+    "developer": "ConcernedApe"
+  },
+  {
+    "id": "5",
+    "title": "Hollow Knight",
+    "coverPhoto": "https://images.unsplash.com/photo-1552820728-8b83bb6b773f?w=400&h=225&fit=crop",
+    "category": "Metroidvania",
+    "downloadLink": "https://www.hollowknight.com/",
+    "description": "Forge your own path in Hollow Knight! An epic action adventure through a vast ruined kingdom of insects and heroes. Explore twisting caverns, battle tainted creatures and befriend bizarre bugs, all in a classic, hand-drawn 2D style.",
+    "ratings": "4.8",
+    "developer": "Team Cherry"
+  },
+  {
+    "id": "6",
+    "title": "Among Us",
+    "coverPhoto": "https://images.unsplash.com/photo-1614294148960-9aa740632a87?w=400&h=225&fit=crop",
+    "category": "Multiplayer",
+    "downloadLink": "https://www.innersloth.com/games/among-us/",
+    "description": "Play with 4-15 players online or via local WiFi as you attempt to prepare your spaceship for departure, but beware as one or more random players among the Crew are Impostors bent on killing everyone!",
+    "ratings": "4.3",
+    "developer": "Innersloth"
+  },
+  {
+    "id": "7",
+    "title": "Undertale",
+    "coverPhoto": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=400&h=225&fit=crop",
+    "category": "RPG",
+    "downloadLink": "https://undertale.com/",
+    "description": "Welcome to UNDERTALE. In this RPG, you control a human who falls underground into the world of monsters. Now you must find your way out... or stay trapped forever. The choice is yours in this unique indie RPG.",
+    "ratings": "4.7",
+    "developer": "Toby Fox"
+  },
+  {
+    "id": "8",
+    "title": "Minecraft",
+    "coverPhoto": "https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=400&h=225&fit=crop",
+    "category": "Sandbox",
+    "downloadLink": "https://www.minecraft.net/",
+    "description": "Explore infinite worlds and build everything from the simplest of homes to the grandest of castles. Play in creative mode with unlimited resources or mine deep into the world in survival mode, crafting weapons and armor to fend off dangerous mobs.",
+    "ratings": "4.6",
+    "developer": "Mojang Studios"
+  }
+]

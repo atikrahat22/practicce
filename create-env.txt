@@ -1,0 +1,34 @@
+INSTRUCTIONS TO CREATE .env FILE:
+=====================================
+
+1. Create a new file named ".env" (without quotes) in the gamehub folder
+   (same location as package.json)
+
+2. Copy and paste this content into the .env file:
+
+VITE_API_KEY=your_api_key_here
+VITE_AUTH_DOMAIN=your_auth_domain_here
+VITE_PROJECT_ID=your_project_id_here
+VITE_STORAGE_BUCKET=your_storage_bucket_here
+VITE_SENDER_ID=your_sender_id_here
+VITE_APP_ID=your_app_id_here
+
+3. Replace the placeholder values with your actual Firebase credentials from:
+   https://console.firebase.google.com/
+   
+   Go to: Project Settings > General > Your apps > Web app config
+
+4. Save the file
+
+5. Restart the dev server (npm run dev)
+
+=====================================
+
+QUICK FIREBASE SETUP:
+1. Go to https://console.firebase.google.com/
+2. Create new project (or use existing)
+3. Enable Authentication > Email/Password & Google
+4. Get config from Project Settings
+5. Paste values in .env file above
+
+=====================================
